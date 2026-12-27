@@ -120,6 +120,9 @@ There is no configuration file. A check runs only if the project already uses th
 | Check before commit | `.github/projections/` exists | `projections compare HEAD --all` |
 | Backlog.md instructions | the project has a Backlog.md folder | none |
 
+Python tools start with `uv run` only if the project has a `uv.lock`. Otherwise they start from its
+`.venv`, so the kit never creates a lock file or an environment in a project that does not use `uv`.
+
 In any other project the hooks do nothing. Which files to lint or test stays in the project's own ruff
 and pytest settings.
 

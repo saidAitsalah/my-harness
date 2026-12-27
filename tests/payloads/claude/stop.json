@@ -1,0 +1,19 @@
+{
+  "session_id": "81de654e-8960-4b62-bdb0-d6e68f5174e5",
+  "transcript_path": "C:\\Users\\José Doe\\.claude\\projects\\C--Users-Jose-Doe-demo-project\\81de654e-8960-4b62-bdb0-d6e68f5174e5.jsonl",
+  "cwd": "C:\\Users\\José Doe\\demo project",
+  "prompt_id": "b81783c9-25bc-400b-8629-38fc6a25ca80",
+  "permission_mode": "acceptEdits",
+  "effort": {
+    "level": "medium"
+  },
+  "model": "claude-haiku-5-5",
+  "context_window": {
+    "context_window_size": 1000000
+  },
+  "hook_event_name": "Stop",
+  "stop_hook_active": false,
+  "last_assistant_message": "I created `hello.py` and changed its content from `x = 1` to `x = 2`. The `git --version` command was not run: the Bash call returned \"This command requires approval,\" so it was not executed. I did not retry it. You can approve it or run `git --version` yourself.",
+  "background_tasks": [],
+  "session_crons": []
+}

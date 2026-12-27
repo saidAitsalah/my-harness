@@ -1,0 +1,30 @@
+{
+  "session_id": "81de654e-8960-4b62-bdb0-d6e68f5174e5",
+  "transcript_path": "C:\\Users\\José Doe\\.claude\\projects\\C--Users-Jose-Doe-demo-project\\81de654e-8960-4b62-bdb0-d6e68f5174e5.jsonl",
+  "cwd": "C:\\Users\\José Doe\\demo project",
+  "prompt_id": "b81783c9-25bc-400b-8629-38fc6a25ca80",
+  "permission_mode": "acceptEdits",
+  "effort": {
+    "level": "medium"
+  },
+  "model": "claude-haiku-5-5",
+  "context_window": {
+    "context_window_size": 1000000
+  },
+  "hook_event_name": "PostToolUse",
+  "tool_name": "Write",
+  "tool_input": {
+    "file_path": "C:\\Users\\José Doe\\demo project\\hello.py",
+    "content": "x = 1"
+  },
+  "tool_response": {
+    "type": "create",
+    "filePath": "C:\\Users\\José Doe\\demo project\\hello.py",
+    "content": "x = 1",
+    "structuredPatch": [],
+    "originalFile": null,
+    "userModified": false
+  },
+  "tool_use_id": "toolu_015TFRVr11G3TpGdfDGDBbU2",
+  "duration_ms": 15
+}

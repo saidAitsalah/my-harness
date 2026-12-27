@@ -1,0 +1,23 @@
+{
+  "artifactDirectoryPath": "C:\\Users\\José Doe\\.gemini\\antigravity-cli\\brain\\a221638b-42ee-4fd2-862d-8bfc5b4063ff",
+  "conversationId": "a221638b-42ee-4fd2-862d-8bfc5b4063ff",
+  "cwd": "C:\\Users\\José Doe\\demo project",
+  "hookEventName": "PreToolUse",
+  "lastUserInput": "Create a file hello.py containing exactly: x = 1  . Then edit that file to change 1 to 2. Then stop. Do not run any commands.",
+  "modelName": "gemini-4-hydrogen-medium",
+  "rootConversationId": "a221638b-42ee-4fd2-862d-8bfc5b4063ff",
+  "stepIdx": 4,
+  "toolCall": {
+    "args": {
+      "Path": "C:\\Users\\José Doe\\demo project\\hello.py",
+      "Replacement": "x = 2",
+      "Target": "x = 1"
+    },
+    "id": "call_156283453160587940",
+    "name": "edit_file"
+  },
+  "transcriptPath": "C:\\Users\\José Doe\\.gemini\\antigravity-cli\\brain\\a221638b-42ee-4fd2-862d-8bfc5b4063ff\\.system_generated\\logs\\transcript_full.jsonl",
+  "workspacePaths": [
+    "C:\\Users\\José Doe\\demo project"
+  ]
+}
